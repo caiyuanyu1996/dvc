@@ -11,9 +11,10 @@ The edit turns raw clips into a story: selects the takes, arranges them on the t
 
 ## Notes
 
-- [[edit/workflow|Project and workflow]] — project setup, bins, media import, and organizing clips
-- [[edit/timeline|Timeline and trimming]] — tracks, ripple/split trim, cuts, and ordering clips
-- [[edit/transitions|Transitions and pacing]] — when a cut or transition serves the story
+- [[shortcuts-moc|Cut & Timeline Shortcuts]] — 检视器切换、上轨、选择、波纹修剪、整组换位的中文操作备忘
+- [[workflow|Project and workflow]] — project setup, bins, media import, and organizing clips
+- [[timeline|Timeline and trimming]] — tracks, ripple/split trim, cuts, and ordering clips
+- [[transitions|Transitions and pacing]] — when a cut or transition serves the story
 
 ## Rough to final
 
